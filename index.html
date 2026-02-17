@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pro Portfolio Gallery</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <div class="wrapper">
+        <div class="menu">
+            <ul>
+                <li class="active" data-filter="all">All</li>
+                <li data-filter="web">Web Design</li>
+                <li data-filter="app">Mobile App</li>
+                <li data-filter="logo">Logo Design</li>
+                <li data-filter="photo">Photography</li>
+            </ul>
+        </div>
+
+        <div class="gallery">
+            <div class="item" data-name="web">
+                <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60" alt="Web Design">
+                <div class="overlay"><i class="fas fa-search-plus"></i></div>
+            </div>
+            <div class="item" data-name="web">
+                <img src="https://images.unsplash.com/photo-1547658719-da2b51169166?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60" alt="Web Design">
+                <div class="overlay"><i class="fas fa-search-plus"></i></div>
+            </div>
+
+            <div class="item" data-name="app">
+                <img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60" alt="App Design">
+                <div class="overlay"><i class="fas fa-search-plus"></i></div>
+            </div>
+            <div class="item" data-name="app">
+                <img src="https://images.unsplash.com/photo-1551650975-87deedd944c3?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60" alt="App Design">
+                <div class="overlay"><i class="fas fa-search-plus"></i></div>
+            </div>
+
+            <div class="item" data-name="logo">
+                <img src="https://images.unsplash.com/photo-1626785774573-4b799312c95d?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60" alt="Logo Design">
+                <div class="overlay"><i class="fas fa-search-plus"></i></div>
+            </div>
+
+            <div class="item" data-name="photo">
+                <img src="https://images.unsplash.com/photo-1452587925148-ce544e77e70d?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60" alt="Photography">
+                <div class="overlay"><i class="fas fa-search-plus"></i></div>
+            </div>
+        </div>
+    </div>
+
+    <div class="lightbox">
+        <div class="lightbox-content">
+            <span class="close-icon">&times;</span>
+            <img src="" alt="Preview" class="lightbox-img">
+            <div class="lightbox-caption">Image Preview</div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
